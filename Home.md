@@ -1,3 +1,11 @@
+Todo
+* `in taxon`
+
+Other candidate ontologies
+* `:old_locus_tag`
+
+## gene2go
+
   * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2go.gz
 
 gene2go (simple version):
