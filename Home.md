@@ -4,6 +4,9 @@ Todo
 Other candidate ontologies
 * `:old_locus_tag`
 
+1千万行あたり、1分以上かかる.
+5千万行近くあるので、6分とかかかる.
+
 ## gene2go
 
   * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2go.gz
