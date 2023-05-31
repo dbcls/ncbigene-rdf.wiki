@@ -5,7 +5,7 @@ Other candidate ontologies
 * `:old_locus_tag`
 
 1千万行あたり、1分以上かかる.
-5千万行近くあるので、6分とかかかる.
+5千万行近くあるので、6.5分とかかかる.
 
 ## gene2go
 
