@@ -1,3 +1,6 @@
+* chromosome, map については、複数の可能性がある? どういう生物か?
+* ontologyを変えて、再ロード
+
 Todo
 * `in taxon`
 
