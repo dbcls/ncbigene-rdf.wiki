@@ -13,6 +13,29 @@ Other candidate ontologies
 * 1分 600万行
 * 5分 3千万行
 
+特殊文字を把握した上で、パーサーを書かないと、バグってしまう。
+```
+$ ct gene_info.2023-05-30.special_chars
+decimal   -         |        \       '       "   "'  count in each field
+44950721  0         0        0       0       0   0   [0] tax_id
+44950721  0         0        0       0       0   0   [1] GeneID
+115240    0         1        3       298     0   0   [2] Symbol
+0         25329887  0        0       3       0   0   [3] LocusTag
+352       37442472  428243   19071   591     0   0   [4] Synonyms
+0         36899176  439198   0       0       0   0   [5] dbXrefs
+14851797  8719696   1236     0       0       0   0   [6] chromosome
+9         44743755  71783    0       0       0   0   [7] map_location
+51        7522      172      27      173452  57  1   [8] description
+0         0         0        0       0       0   0   [9] type_of_gene
+0         44569891  0        0       1       0   0   [10] Symbol_from_nomenclature_authority
+7         44577798  0        0       859     0   0   [11] Full_name_from_nomenclature_authority
+0         44569891  0        0       0       0   0   [12] Nomenclature_status
+33        11145861  2592672  128531  184833  2   0   [13] Other_designations
+44950721  0         0        0       0       0   0   [14] Modification_date
+0         44819899  4245     0       0       0   0   [15] Feature_type
+44950721                                             genes in total
+```
+
 ## gene2go
 
   * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2go.gz
