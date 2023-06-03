@@ -1,5 +1,3 @@
-* chromosome, map については、複数の可能性がある? どういう生物か?
-  * 複数あるなら、分解して、各々を目的語としてぶら下げないといけない.
 * ontologyを変えて、再ロード
 
 Todo
@@ -35,6 +33,8 @@ decimal   -         |        \       '       "   "'  count in each field
 0         44819899  4245     0       0       0   0   [15] Feature_type
 44950721                                             genes in total
 ```
+* chromosome, map については、複数の可能性がある? どういう生物か?
+  * 複数あるなら、分解して、各々を目的語としてぶら下げないといけない.
 
 ## gene2go
 
