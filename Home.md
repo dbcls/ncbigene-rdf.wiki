@@ -6,7 +6,7 @@ Todo
 Other candidate ontologies
 * `:old_locus_tag`
 
-1千万行のパースに1分以上、全部で5分以上かかる.
+gene_info のパースには、5分以上かかる.
 * 1秒 10万行
 * 1分 600万行
 * 5分 3千万行
