@@ -13,7 +13,7 @@ Other candidate ontologies
 * 1分 600万行
 * 5分 3千万行
 
-特殊文字を把握した上で、パーサーを書かないと、バグってしまう。
+正しくパースするためには、各カラムに出現する特殊文字を把握する必要がある。
 ```
 $ ct gene_info.2023-05-30.special_chars
 decimal   -         |        \       '       "   "'  count in each field
