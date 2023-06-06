@@ -1,8 +1,5 @@
 * ontologyをpurlから転送するか?
 
-Todo
-* `in taxon`
-
 Other candidate ontologies
 * `:old_locus_tag`
 
