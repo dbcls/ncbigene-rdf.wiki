@@ -1,4 +1,4 @@
-* ontologyを変えて、再ロード
+* ontologyをpurlから転送するか?
 
 Todo
 * `in taxon`
