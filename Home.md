@@ -1,8 +1,9 @@
-Other candidate ontologies
-* `:old_locus_tag`
 * chromosome, map については、複数の可能性がある? どういう生物か?
   * 複数あるなら、分解して、各々を目的語としてぶら下げないといけない.
   * パターンがいろいろある. とりあえず分解せずそのままでもいいのではないか.
+
+Other candidate ontologies
+* `:old_locus_tag`
 * 新しいネームスペースはpurl.jpにして転送するか?
 
 ## gene_info
