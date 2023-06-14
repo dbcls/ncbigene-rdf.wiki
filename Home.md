@@ -2,6 +2,14 @@ Other candidate ontologies
 * `:old_locus_tag`
 * 新しいネームスペースはpurl.jpにして転送するか?
 
+human の NCBI Gene ID を含むリソース
+* NCBI Gene
+* HUGO
+* UniProt
+* GTEx
+* RefEx
+* COXPRESdb
+
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/All_Data.gene_info.gz も同じ. 
