@@ -64,6 +64,12 @@ decimal   -         |        \       '       "   "'  count in each field
   * 63221 (ネアンデルタール人) : 37 行
   * 741158 (デニソワ人) : 36 行
 
+### locus_tagについて
+[/locus_tag qualifier の記載法](https://www.ddbj.nig.ac.jp/ddbj/locus_tag.html)（DDBJ）
+* 2005年以降、locus_tagの形式がfixされた. 
+  * locus_tag prefix は3-12文字の英数字 (最初の1文字目は英字).
+  * 一般的に, ゲノム上での出現順序になると期待されるが, 更新などによって乱れることもあり得る.
+
 ## gene_ortholog
 2022-05-11
 * 3カラム目のrelationshipは全てOrtholog
