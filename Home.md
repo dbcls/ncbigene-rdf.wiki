@@ -33,7 +33,7 @@ decimal   -         |        \       '       "   "'  count in each field
 44950721                                             genes in total
 ```
 
-gene_infoのパースにはPerlで5分以上かかる.
+全体をパースするにはPerlで5分以上かかる.
 * 1秒 10万行
 * 1分 600万行
 * 5分 3千万行
