@@ -21,7 +21,6 @@ $ gunzip gene2go.gz
 $ ./gene2go.pl gene2go > gene2go.ttl
 ```
 
-Part of Turtle file:
 ```
 @prefix ncbigene: <http://identifiers.org/ncbigene/> .
 @prefix obo: <http://purl.obolibrary.org/obo/> .
