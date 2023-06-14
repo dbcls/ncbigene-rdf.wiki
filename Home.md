@@ -1,5 +1,5 @@
 Other candidate ontologies
-* `:old_locus_tag`
+* `insdc:old_locus_tag`
 * 新しいネームスペースはpurl.jpにして転送するか?
 
 ## gene_info
