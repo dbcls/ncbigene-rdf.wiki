@@ -8,6 +8,12 @@ Other candidate ontologies
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/All_Data.gene_info.gz も同じ. 
 
+毎日更新される
+* 日本時間の10-13時くらい（午後にファイル見ると、新しくなっているはず）
+* ダウンロードに1分、解凍に0.5分、変換に6.7分 (→15GB)、ロードに20.5分 (423Mトリプル) なので、30分もあれば更新できるはず
+* All_Data.gene_info の内容も同じだが、タイムスタンプが遅い (4分くらい)
+* Homo_sapiens.gene_info のタイムスタンプは、さらに遅い (1分半くらい)
+
 正しくパースするためには、各カラムに出現する特殊文字を把握する必要がある。
 ```
 $ ct gene_info.2023-05-30.special_chars
@@ -38,12 +44,6 @@ decimal   -         |        \       '       "   "'  count in each field
 * 10万行なら1秒かからないが
 * 600万行で分単位になる
 * 全体で5千万行弱あるので、5分以上かかる
-
-毎日更新される
-* 日本時間の10-13時くらい（午後にファイル見ると、新しくなっているはず）
-* ダウンロードに1分、解凍に0.5分、変換に6.7分 (→15GB)、ロードに20.5分 (423Mトリプル) なので、30分もあれば更新できるはず
-* All_Data.gene_info の内容も同じだが、タイムスタンプが遅い (4分くらい)
-* Homo_sapiens.gene_info のタイムスタンプは、さらに遅い (1分半くらい)
 
 2022-09-30
 * 解凍後 5.3GB
