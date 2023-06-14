@@ -34,6 +34,39 @@ decimal   -         |        \       '       "   "'  count in each field
   * 複数あるなら、分解して、各々を目的語としてぶら下げないといけない.
   * パターンがいろいろある. とりあえず分解せずそのままでもいいのではないか.
 
+## gene_info
+* ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
+* ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/All_Data.gene_info.gz も同じ. 
+
+#### 毎日更新される
+* 日本時間の10-13時くらい（午後にファイル見ると、新しくなっているはず）
+* ダウンロードに1分、解凍に0.5分、変換に6.7分 (→15GB)、ロードに20.5分 (423Mトリプル) なので、30分もあれば更新できるはず
+* All_Data.gene_info の内容も同じだが、タイムスタンプが遅い (4分くらい)
+* Homo_sapiens.gene_info のタイムスタンプは、さらに遅い (1分半くらい)
+
+####　調査日：2022-09-30
+* 解凍後 5.3GB
+* 39,972,773 行 (約4千万行)
+* 各行が, ユニークな1遺伝子に対応 (ヘッダー行1行あり)
+* 16カラムからなる (計 100-200文字くらい)
+* ちなみに第1カラムのtax_idに対して以下のようなフィルターをかけると, Homo_sapiens.gene_info と全く同じになる.
+  * 9606 (ヒト)
+  * 63221 (ネアンデルタール人)
+  * 741158 (デニソワ人)
+
+### Homo_sapiens.gene_info
+* ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz
+#### 調査日：2022-09-30
+* 解凍後 17MB
+* 81,492 行
+  * 9606 (ヒト) : 81,418 行
+  * 63221 (ネアンデルタール人) : 37 行
+  * 741158 (デニソワ人) : 36 行
+
+## gene_ortholog
+* 2022-05-11
+* 3カラム目のrelationshipは全てOrtholog
+
 ## gene2go
 
   * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2go.gz
