@@ -1,6 +1,8 @@
 Other candidate ontologies
 * `insdc:old_locus_tag`
-* 新しいネームスペースはpurl.jpにして転送するか?
+
+新しいネームスペース
+* purl.jpを使って転送するか?
 
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
