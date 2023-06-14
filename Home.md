@@ -4,7 +4,6 @@ Other candidate ontologies
 新しいネームスペース
 * purl.jpを使って転送するか? (302)
   * http://purl.jp/ncbi/gene#
-  * http://purl.jp/ncbigene#
 
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
