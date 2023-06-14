@@ -5,6 +5,7 @@ Other candidate ontologies
 * purl.jpを使って転送するか? (302)
   * http://purl.jp/ncbi/gene
   * http://purl.jp/ncbi
+  * http://purl.jp/ncbi/ontology
 
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
