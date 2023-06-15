@@ -38,6 +38,26 @@ decimal   -         |        \       '       "   "'  count in each field
 44950721  0         0        0       0       0   0   [14] Modification_date
 0         44819899  4245     0       0       0   0   [15] Feature_type
 44950721                                             genes in total
+
+
+decimal   -         |        ;      \       '       "   "'  count in each field
+45186351  0         0        0      0       0       0   0   [0] tax_id
+45186351  0         0        0      0       0       0   0   [1] GeneID
+115240    0         1        609    3       298     0   0   [2] Symbol
+0         25548826  0        0      0       3       0   0   [3] LocusTag
+351       37676590  428272   411    19071   591     0   0   [4] Synonyms
+0         37134805  439202   0      0       0       0   0   [5] dbXrefs
+15015967  8736400   1236     21     0       0       0   0   [6] chromosome
+9         44979383  71784    106    0       0       0   0   [7] map_location
+51        7522      172      18268  27      173931  57  1   [8] description
+0         0         0        0      0       0       0   0   [9] type_of_gene
+0         44805516  0        356    0       1       0   0   [10] Symbol_from_nomenclature_authority
+7         44813423  0        99     0       859     0   0   [11] Full_name_from_nomenclature_authority
+0         44805516  0        0      0       0       0   0   [12] Nomenclature_status
+33        11256592  2594393  9688   128531  185546  2   0   [13] Other_designations
+45186351  0         0        0      0       0       0   0   [14] Modification_date
+0         45055552  5924     0      0       0       0   0   [15] Feature_type
+45186351                                                    genes in total
 ```
 * chromosome, map については、複数の可能性がある? どういう生物か?
   * 複数あるなら、分解して、各々を目的語としてぶら下げないといけない.
