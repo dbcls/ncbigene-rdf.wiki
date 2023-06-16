@@ -1,5 +1,5 @@
 新しいネームスペース
-* ncbi
+* ncbio:
   * https://dbcls.github.io/ncbigene-rdf/ontology.ttl#
 * purl.jpを使って転送するか? (302)
   * http://purl.jp/ncbi/gene#
