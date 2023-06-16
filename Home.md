@@ -10,7 +10,7 @@ Other candidate ontologies
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/All_Data.gene_info.gz も同じ. 
 
-毎日更新される
+毎日更新されている
 * 日本時間の10-13時くらい（午後にファイル見ると、新しくなっているはず）
   * All_Data.gene_info の内容も同じだが、タイムスタンプが (4分くらい) 遅い
   * Homo_sapiens.gene_info のタイムスタンプは、さらに (1分半くらい) 遅い
