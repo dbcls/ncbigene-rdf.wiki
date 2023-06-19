@@ -79,5 +79,5 @@ decimal   -         |        ;      \       '       "   "'  count in each field
 2022-05-11
 * 3カラム目のrelationshipは全てOrtholog
 
-# C言語
+## C言語
 * `stack smashing detected`
