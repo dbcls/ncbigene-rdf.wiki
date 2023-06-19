@@ -78,3 +78,6 @@ decimal   -         |        ;      \       '       "   "'  count in each field
 ## gene_ortholog
 2022-05-11
 * 3カラム目のrelationshipは全てOrtholog
+
+## C言語
+* `stack smashing detected`
