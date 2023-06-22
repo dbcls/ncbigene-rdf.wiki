@@ -79,7 +79,7 @@ decimal   -         |        ;      \       '       "   "'  count in each field
 2022-05-11
 * 3カラム目のrelationshipは全てOrtholog
 
-主にvertebrates, insectsのゲノム
+vertebrates, insectsのゲノム
 * All vs all の生物種でリンクがあるわけではない
 * リファレンスゲノム(ヒトなど)の遺伝子をハブとして、新しいゲノムの遺伝子へリンクしている？
 
