@@ -1,12 +1,13 @@
 新しいネームスペース
-* ncbio:
+* GitHub Pagesで公開
   * https://dbcls.github.io/ncbigene-rdf/ontology.ttl#
 * purl.jpを使って転送するか? (302)
   * http://purl.jp/ncbi/gene#
   * http://purl.jp/ncbio#
 
-Other candidate ontologies
-* `insdc:old_locus_tag`
+Other candidate properties
+* insdc:
+  * `insdc:old_locus_tag`
 
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
