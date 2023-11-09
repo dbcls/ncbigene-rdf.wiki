@@ -76,13 +76,5 @@ decimal   -         |        ;      \       '       "   "'  count in each field
   * locus_tag prefix は3-12文字の英数字 (最初の1文字目は英字).
   * 一般的に, ゲノム上での出現順序になると期待されるが, 更新などによって乱れることもあり得る.
 
-## gene_ortholog
-2022-05-11
-* 3カラム目のrelationshipは全てOrtholog
-
-vertebrates, insects etc. のゲノム
-* All vs all の生物種でリンクがあるわけではない
-* リファレンスゲノム(ヒトなど)の遺伝子をハブとして、新しいゲノムの遺伝子へリンクしている？
-
 ## C言語
 * `stack smashing detected`
