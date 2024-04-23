@@ -12,6 +12,7 @@ Other candidate properties
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/All_Data.gene_info.gz も同じ. 
+  * 両者のファイルサイズが違うように見えるが、解凍すると同じになる。
 
 毎日更新されている
 * 日本時間の10-13時くらい（午後にファイル見ると、新しくなっているはず）
