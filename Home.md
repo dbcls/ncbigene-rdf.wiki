@@ -9,6 +9,30 @@ Other candidate properties
 * insdc:
   * `insdc:old_locus_tag`
 
+GG => ヒト、(チンプ)、マウス、(ラット)、線虫、ハエ
+### リファレンスゲノム
+* `taxid:9606` ヒト
+* `taxid:10090` マウス
+* `taxid:7955` ゼブラフィッシュ
+* `taxid:7227` ハエ
+* `taxid:6239` 線虫
+* `taxid:559292` 出芽酵母
+* `taxid:3702` シロイヌナズナ
+
+### モデル生物
+* `taxid:10116` ラット
+* `taxid:8090` メダカ
+* `taxid:4896` 分裂酵母
+* `taxid:511145` 大腸菌
+* `taxid:39947` イネ
+* `taxid:70091` カイコ
+* `taxid:31033` トラフグ
+
+### 準モデル生物
+* `taxid:9598` チンパンジー
+* `taxid:4577` トウモロコシ
+* `taxid:3847` ダイズ
+
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/All_Data.gene_info.gz も同じ. 
