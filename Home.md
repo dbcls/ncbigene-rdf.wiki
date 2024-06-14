@@ -22,15 +22,15 @@ Other candidate properties
 
 ### モデル生物
 * `taxid:10116` ラット
-* `taxid:8090` メダカ
 * `taxid:4896` 分裂酵母
 * `taxid:511145` 大腸菌
 * `taxid:39947` イネ
-* `taxid:70091` カイコ
 * `taxid:31033` トラフグ
 
 ### 準モデル生物
 * `taxid:9598` チンパンジー
+* `taxid:8090` メダカ
+* `taxid:70091` カイコ
 * `taxid:4577` トウモロコシ
 * `taxid:3847` ダイズ
 * `taxid:7460` セイヨウミツバチ
