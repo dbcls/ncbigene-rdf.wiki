@@ -9,7 +9,7 @@ Other candidate properties
 * insdc:
   * `insdc:old_locus_tag`
 
-## 代表的な生物
+## 代表的な生物種
 
 ### リファレンスゲノム
 * `taxid:9606` ヒト
