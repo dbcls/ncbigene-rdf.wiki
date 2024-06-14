@@ -9,7 +9,8 @@ Other candidate properties
 * insdc:
   * `insdc:old_locus_tag`
 
-GG => ヒト、(チンプ)、マウス、(ラット)、線虫、ハエ
+## 代表的な生物
+
 ### リファレンスゲノム
 * `taxid:9606` ヒト
 * `taxid:10090` マウス
@@ -32,6 +33,8 @@ GG => ヒト、(チンプ)、マウス、(ラット)、線虫、ハエ
 * `taxid:9598` チンパンジー
 * `taxid:4577` トウモロコシ
 * `taxid:3847` ダイズ
+
+GG => ヒト、(チンプ)、マウス、(ラット)、線虫、ハエ
 
 ## gene_info
 * ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
