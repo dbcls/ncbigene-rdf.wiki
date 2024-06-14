@@ -33,6 +33,7 @@ Other candidate properties
 * `taxid:9598` チンパンジー
 * `taxid:4577` トウモロコシ
 * `taxid:3847` ダイズ
+* `taxid:7460` ミツバチ
 
 GG => ヒト、(チンプ)、マウス、(ラット)、線虫、ハエ
 
