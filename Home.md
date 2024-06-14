@@ -26,6 +26,8 @@ Other candidate properties
 * `taxid:511145` 大腸菌
 * `taxid:39947` イネ
 * `taxid:31033` トラフグ
+* 枯草菌
+* シアノバクテリア
 
 ### 準モデル生物
 * `taxid:9598` チンパンジー
