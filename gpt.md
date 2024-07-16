@@ -1,6 +1,9 @@
-human: 150,814 genes => 58,648円の計算 (gpt-4o,150円/ドル)
+
+human: 150,814 genes => 58,648円の計算
 * input tokens: 19,570,794
 * output tokens: 19,542,473
+* gpt-4o
+* 150円/ドル
 
 ```
 $ c 116844.out l gpt --ja > 116844.ja
